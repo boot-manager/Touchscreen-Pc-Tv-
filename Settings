@@ -1,0 +1,14 @@
+touchs = 1
+   click = 2
+  clickopen = 4
+clickclose = 1
+    openmenu = 1
+   call[?????]
+     message =[?????]
+clicktext = 0.1
+   web: https://github.com/
+   web: https://youtube.com/
+   web: https://google.com/
+   web: https://aesirmc.com/
+   web: https://eaglecraft.com/
+   web: https://mozillatouch.com/
