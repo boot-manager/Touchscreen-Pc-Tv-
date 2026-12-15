@@ -1,0 +1,7 @@
+touch.boot
+   touch.click
+click.pen/finger
+ clicktextopen.click
+      pen/finger.sensor round_in_no
+[Windows/Tv] open.click 
+open.app : wikipedia.org bing.com google.com edge.com moxillafirefox
